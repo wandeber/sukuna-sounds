@@ -1,0 +1,101 @@
+{
+  "id": "kenney:kenney_interface_sounds:scratch_001",
+  "kind": "sound-effect",
+  "title": "Scratch 001",
+  "titleEs": "Rascado",
+  "shortDescription": "Rascado, variante 001.",
+  "description": "Scratch 001. Interface feedback sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "interface",
+    "scratch"
+  ],
+  "categories": [
+    "Interface"
+  ],
+  "searchAliases": [
+    "rascado",
+    "ui",
+    "button",
+    "notification",
+    "botón",
+    "notificación",
+    "interfaz",
+    "texto",
+    "énfasis",
+    "aviso"
+  ],
+  "author": {
+    "name": "Kenney",
+    "url": "https://kenney.nl/"
+  },
+  "source": {
+    "provider": "Kenney",
+    "sourceId": "addons/kenney_interface_sounds/scratch_001.wav",
+    "pageUrl": "https://kenney.nl/assets/interface-sounds",
+    "downloadUrl": "https://raw.githubusercontent.com/Calinou/kenney-interface-sounds/4596a49eaf5a533948d49a47467f606bcdea70ff/addons/kenney_interface_sounds/scratch_001.wav",
+    "mirrorUrl": "https://github.com/Calinou/kenney-interface-sounds/tree/4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "revision": "4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "originalSha256": "8db53f023af3410573861dc7b434a052965b6282573b999af17e31d23557d7d2"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Scratch 001\" by Kenney — https://kenney.nl/\nSource: https://kenney.nl/assets/interface-sounds\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "84bafdd1f1f31579db1687d274a73c122060ee91c27795cebdc43949525771d3",
+    "sizeBytes": 14286,
+    "durationSeconds": 0.16108843537414966,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Scratch-001--6e22039911.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "scratch_001.wav",
+    "pack": "Interface Sounds",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "001",
+    "actions": [
+      "scratch"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "interface feedback",
+        "text accent",
+        "notification"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "84bafdd1f1f31579db1687d274a73c122060ee91c27795cebdc43949525771d3",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": null,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.8,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

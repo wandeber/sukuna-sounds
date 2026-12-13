@@ -1,0 +1,92 @@
+{
+  "id": "rubberduck:100-CC0-wood-metal-SFX:wood_misc_07",
+  "kind": "sound-effect",
+  "title": "Wood misc 07",
+  "titleEs": "Sonido de madera",
+  "shortDescription": "Sonido de madera, variante 07.",
+  "description": "Wood misc 07. Wooden object sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "wood"
+  ],
+  "categories": [
+    "Wood"
+  ],
+  "searchAliases": [
+    "madera",
+    "wood",
+    "wooden",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-CC0-wood-metal-SFX/wood_misc_07.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-CC0-wood-metal-SFX/wood_misc_07.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "0868c3ad57a72cab43e8904a030156efe9169717d886517341f0abc2942d14eb"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Wood misc 07\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-metal-and-wood-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "ea20f2da15ddf3cc5902ead4ad5b7f727a11f5bd03edf32d00ce6e32e03b55f7",
+    "sizeBytes": 84806,
+    "durationSeconds": 0.4412916666666667,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Wood-misc-07--2e5a67d7b0.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "wood_misc_07.ogg",
+    "pack": "100-CC0-wood-metal-SFX",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "wood",
+    "variant": "07",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "ea20f2da15ddf3cc5902ead4ad5b7f727a11f5bd03edf32d00ce6e32e03b55f7",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -13.3,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -1,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

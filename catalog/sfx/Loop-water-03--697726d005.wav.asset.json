@@ -1,0 +1,98 @@
+{
+  "id": "rubberduck:40-cc0-water-splash-slime-sfx:loop_water_03",
+  "kind": "sound-effect",
+  "title": "Loop water 03",
+  "titleEs": "Agua en bucle",
+  "shortDescription": "Agua en bucle, variante 03.",
+  "description": "Loop water 03. Water or liquid sound. The publisher labels this as a loop; seamlessness has not been auditioned.",
+  "tags": [
+    "water and liquids",
+    "loop",
+    "water"
+  ],
+  "categories": [
+    "Water and Liquids"
+  ],
+  "searchAliases": [
+    "bucle",
+    "ambiente",
+    "agua",
+    "wet",
+    "liquid",
+    "líquido",
+    "mojado",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "40-cc0-water-splash-slime-sfx/loop_water_03.ogg",
+    "pageUrl": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/40-cc0-water-splash-slime-sfx/loop_water_03.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "39b165ed0b2eda87e8db6176d8c3f4c7eb791e009d83481a2b4d7483c725d818"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Loop water 03\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/40-cc0-water-splash-slime-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "8b8fa16142caf3c6ff3ff479726ed416046da584f612b57e690f48d216f796f5",
+    "sizeBytes": 679970,
+    "durationSeconds": 3.5411041666666665,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Loop-water-03--697726d005.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "loop_water_03.ogg",
+    "pack": "40-cc0-water-splash-slime-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "publisher-labelled",
+    "material": "water",
+    "variant": "03",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "8b8fa16142caf3c6ff3ff479726ed416046da584f612b57e690f48d216f796f5",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -32.9,
+    "loudnessRangeLu": 0.8,
+    "truePeakDbtp": -13.9,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

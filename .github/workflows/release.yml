@@ -1,0 +1,30 @@
+name: Build and publish sound effects
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Validate rights, build the pack and test the ZIP
+        run: |
+          python3 tools/build.py "${GITHUB_REF_NAME#v}"
+          cd dist
+          sha256sum --check SHA256SUMS
+          python3 -m zipfile -t sfx.zip
+      - name: Publish the verified downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "Sukuna Sounds $GITHUB_REF_NAME" \
+            --notes "Download sfx.zip for the WAV files. For offline installation in Sukuna, use sfx.sound-pack.json and sfx-001.soundpack together. All recordings are CC0 1.0. No credit line is required."

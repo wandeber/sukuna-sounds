@@ -1,0 +1,96 @@
+{
+  "id": "rubberduck:100-CC0-wood-metal-SFX:wood_cracking_04",
+  "kind": "sound-effect",
+  "title": "Wood cracking 04",
+  "titleEs": "Crujido de madera",
+  "shortDescription": "Crujido de madera, variante 04.",
+  "description": "Wood cracking 04. Wooden object sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "wood",
+    "cracking"
+  ],
+  "categories": [
+    "Wood"
+  ],
+  "searchAliases": [
+    "madera",
+    "crujido",
+    "wood",
+    "wooden",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-CC0-wood-metal-SFX/wood_cracking_04.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-CC0-wood-metal-SFX/wood_cracking_04.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "9ac6d1ab3bce4a872bbde85fc1dc73f8243c1cfed95b0d135f3632be8b632e38"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Wood cracking 04\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-metal-and-wood-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "bf1d6506bbed9bd14fc645d03194a5b9b925200e537450b688fe1533575eb408",
+    "sizeBytes": 48006,
+    "durationSeconds": 0.249625,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Wood-cracking-04--0ed3f52145.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "wood_cracking_04.ogg",
+    "pack": "100-CC0-wood-metal-SFX",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "wood",
+    "variant": "04",
+    "actions": [
+      "cracking"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "bf1d6506bbed9bd14fc645d03194a5b9b925200e537450b688fe1533575eb408",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": null,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.6,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

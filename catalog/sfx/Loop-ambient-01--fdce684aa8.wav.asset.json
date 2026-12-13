@@ -1,0 +1,99 @@
+{
+  "id": "rubberduck:50-cc0-sci-fi-sfx:loop_ambient_01",
+  "kind": "sound-effect",
+  "title": "Loop ambient 01",
+  "titleEs": "Ambiente de ciencia ficción en bucle",
+  "shortDescription": "Ambiente de ciencia ficción en bucle, variante 01.",
+  "description": "Loop ambient 01. Science-fiction sound effect. The publisher labels this as a loop; seamlessness has not been auditioned.",
+  "tags": [
+    "sci-fi",
+    "loop",
+    "ambient"
+  ],
+  "categories": [
+    "Sci-Fi"
+  ],
+  "searchAliases": [
+    "bucle",
+    "ambiente",
+    "atmosfera",
+    "sci-fi",
+    "science fiction",
+    "futuristic",
+    "ciencia ficción",
+    "futurista",
+    "gráfico",
+    "énfasis"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "50-cc0-sci-fi-sfx/loop_ambient_01.ogg",
+    "pageUrl": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/50-cc0-sci-fi-sfx/loop_ambient_01.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "eb9a8f8bc77975b19345e027881e5d05897132ff3d7b055bab3c7e2ce71951fe"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Loop ambient 01\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/50-cc0-sci-fi-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "c8cea4df55cb1e208677354e861ff252a07f51a9fa56d1450094ee4fe31880f4",
+    "sizeBytes": 1097982,
+    "durationSeconds": 6.223945578231293,
+    "sampleRateHz": 44100,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Loop-ambient-01--fdce684aa8.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "loop_ambient_01.ogg",
+    "pack": "50-cc0-sci-fi-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "publisher-labelled",
+    "material": null,
+    "variant": "01",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "science-fiction scene",
+        "graphic accent"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "c8cea4df55cb1e208677354e861ff252a07f51a9fa56d1450094ee4fe31880f4",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -26.7,
+    "loudnessRangeLu": 1,
+    "truePeakDbtp": -13,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

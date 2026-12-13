@@ -1,0 +1,102 @@
+{
+  "id": "kenney:kenney_interface_sounds:error_006",
+  "kind": "sound-effect",
+  "title": "Error 006",
+  "titleEs": "Aviso de error",
+  "shortDescription": "Aviso de error, variante 006.",
+  "description": "Error 006. Interface feedback sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "interface",
+    "error"
+  ],
+  "categories": [
+    "Interface"
+  ],
+  "searchAliases": [
+    "error",
+    "fallo",
+    "ui",
+    "button",
+    "notification",
+    "botón",
+    "notificación",
+    "interfaz",
+    "texto",
+    "énfasis",
+    "aviso"
+  ],
+  "author": {
+    "name": "Kenney",
+    "url": "https://kenney.nl/"
+  },
+  "source": {
+    "provider": "Kenney",
+    "sourceId": "addons/kenney_interface_sounds/error_006.wav",
+    "pageUrl": "https://kenney.nl/assets/interface-sounds",
+    "downloadUrl": "https://raw.githubusercontent.com/Calinou/kenney-interface-sounds/4596a49eaf5a533948d49a47467f606bcdea70ff/addons/kenney_interface_sounds/error_006.wav",
+    "mirrorUrl": "https://github.com/Calinou/kenney-interface-sounds/tree/4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "revision": "4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "originalSha256": "7ed3f06867e213edcb7b314c693e30a6ffe5ea5c694c19b130c4727810a5729a"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Error 006\" by Kenney — https://kenney.nl/\nSource: https://kenney.nl/assets/interface-sounds\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "07bbe34359f8e5bbc194941afa8b01b48d5a5af763670e998d084e8bddd1478b",
+    "sizeBytes": 46030,
+    "durationSeconds": 0.5209977324263039,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Error-006--624758a4ba.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "error_006.wav",
+    "pack": "Interface Sounds",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "006",
+    "actions": [
+      "error"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "interface feedback",
+        "text accent",
+        "notification"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "07bbe34359f8e5bbc194941afa8b01b48d5a5af763670e998d084e8bddd1478b",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -19.8,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.8,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

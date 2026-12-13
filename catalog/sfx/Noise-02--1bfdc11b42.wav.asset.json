@@ -1,0 +1,94 @@
+{
+  "id": "rubberduck:100-CC0-SFX:noise_02",
+  "kind": "sound-effect",
+  "title": "Noise 02",
+  "titleEs": "Ruido",
+  "shortDescription": "Ruido, variante 02.",
+  "description": "Noise 02. Object or noise sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "other objects",
+    "noise"
+  ],
+  "categories": [
+    "Other Objects"
+  ],
+  "searchAliases": [
+    "ruido",
+    "object",
+    "noise",
+    "objeto",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-CC0-SFX/noise_02.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-CC0-SFX/noise_02.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "65c3fc73139f56af481a54082fefb10b671b1881dd5e1ea1ecfdc20b84f7f795"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Noise 02\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "a0d63e32c3e22c30c56be024423a795316c7a8eb33aeebd48e410a7e66ac110f",
+    "sizeBytes": 97566,
+    "durationSeconds": 0.50775,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Noise-02--1bfdc11b42.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "noise_02.ogg",
+    "pack": "100-CC0-SFX",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "02",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "a0d63e32c3e22c30c56be024423a795316c7a8eb33aeebd48e410a7e66ac110f",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -20.5,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -5.8,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

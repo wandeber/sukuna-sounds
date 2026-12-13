@@ -1,0 +1,99 @@
+{
+  "id": "rubberduck:50-cc0-sci-fi-sfx:retro_beep_04",
+  "kind": "sound-effect",
+  "title": "Retro beep 04",
+  "titleEs": "Pitido electrónico retro",
+  "shortDescription": "Pitido electrónico retro, variante 04.",
+  "description": "Retro beep 04. Science-fiction sound effect. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "sci-fi",
+    "retro",
+    "beep"
+  ],
+  "categories": [
+    "Sci-Fi"
+  ],
+  "searchAliases": [
+    "retro",
+    "videojuego",
+    "pitido",
+    "sci-fi",
+    "science fiction",
+    "futuristic",
+    "ciencia ficción",
+    "futurista",
+    "gráfico",
+    "énfasis"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "50-cc0-sci-fi-sfx/retro_beep_04.ogg",
+    "pageUrl": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/50-cc0-sci-fi-sfx/retro_beep_04.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "b0cd6dded53d54e3dd80c73410dbdc7ffb022f98adeee75a6cd1eedac180df08"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Retro beep 04\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/50-cc0-sci-fi-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "1fbe57af2ba98c2cbe5c09282ed743bfc40d279f5df12c9ad6297bb62941da9c",
+    "sizeBytes": 127302,
+    "durationSeconds": 0.7212244897959184,
+    "sampleRateHz": 44100,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Retro-beep-04--f305c7ae65.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "retro_beep_04.ogg",
+    "pack": "50-cc0-sci-fi-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "04",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "science-fiction scene",
+        "graphic accent"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "1fbe57af2ba98c2cbe5c09282ed743bfc40d279f5df12c9ad6297bb62941da9c",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -18.5,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -5.5,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

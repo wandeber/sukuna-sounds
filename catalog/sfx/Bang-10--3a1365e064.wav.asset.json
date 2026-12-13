@@ -1,0 +1,95 @@
+{
+  "id": "rubberduck:25-CC0-bang-sfx:bang_10",
+  "kind": "sound-effect",
+  "title": "Bang 10",
+  "titleEs": "Estallido",
+  "shortDescription": "Estallido, variante 10.",
+  "description": "Bang 10. Bang, explosion or firework sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "explosions and fireworks",
+    "bang"
+  ],
+  "categories": [
+    "Explosions and Fireworks"
+  ],
+  "searchAliases": [
+    "estallido",
+    "bang",
+    "explosion",
+    "explosión",
+    "pirotecnia",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "25-CC0-bang-sfx/bang_10.ogg",
+    "pageUrl": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/25-CC0-bang-sfx/bang_10.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "c012d643e9cac159729a1026f6a8f70a6f84be7bdddc18fc8051243f814a17ec"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Bang 10\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/25-cc0-bang-firework-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "af4aed3fff21a6a0ed033f0e64f246497dee51d538b605cceb83bfc7ef230839",
+    "sizeBytes": 264282,
+    "durationSeconds": 1.3760625,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Bang-10--3a1365e064.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "bang_10.ogg",
+    "pack": "25-CC0-bang-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "10",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "af4aed3fff21a6a0ed033f0e64f246497dee51d538b605cceb83bfc7ef230839",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -23.7,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.2,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

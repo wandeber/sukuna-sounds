@@ -1,0 +1,100 @@
+{
+  "id": "rubberduck:25-CC0-bang-sfx:fw_loop",
+  "kind": "sound-effect",
+  "title": "Firework loop",
+  "titleEs": "Fuegos artificiales en bucle",
+  "shortDescription": "Fuegos artificiales en bucle.",
+  "description": "Firework loop. Bang, explosion or firework sound. The publisher labels this as a loop; seamlessness has not been auditioned.",
+  "tags": [
+    "explosions and fireworks",
+    "firework",
+    "loop"
+  ],
+  "categories": [
+    "Explosions and Fireworks"
+  ],
+  "searchAliases": [
+    "fuegos",
+    "artificiales",
+    "bucle",
+    "ambiente",
+    "bang",
+    "explosion",
+    "explosión",
+    "estallido",
+    "pirotecnia",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "25-CC0-bang-sfx/fw_loop.ogg",
+    "pageUrl": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/25-CC0-bang-sfx/fw_loop.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "f584e533bbbf236efe49506ab1caaad9269375ce260ee773bbd8f1448c05ea34"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Firework loop\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/25-cc0-bang-firework-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "3fec0cfc91906c44978342239d2665f28d29bc6834916e45b3b8d2e391b45bea",
+    "sizeBytes": 2859570,
+    "durationSeconds": 14.8931875,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Firework-loop--43edb7a9af.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "fw_loop.ogg",
+    "pack": "25-CC0-bang-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "publisher-labelled",
+    "material": null,
+    "variant": null,
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "3fec0cfc91906c44978342239d2665f28d29bc6834916e45b3b8d2e391b45bea",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -25.5,
+    "loudnessRangeLu": 4.5,
+    "truePeakDbtp": 0,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

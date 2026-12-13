@@ -1,0 +1,102 @@
+{
+  "id": "kenney:kenney_interface_sounds:confirmation_002",
+  "kind": "sound-effect",
+  "title": "Confirmation 002",
+  "titleEs": "Confirmación de interfaz",
+  "shortDescription": "Confirmación de interfaz, variante 002.",
+  "description": "Confirmation 002. Interface feedback sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "interface",
+    "confirmation"
+  ],
+  "categories": [
+    "Interface"
+  ],
+  "searchAliases": [
+    "confirmacion",
+    "aceptar",
+    "ui",
+    "button",
+    "notification",
+    "botón",
+    "notificación",
+    "interfaz",
+    "texto",
+    "énfasis",
+    "aviso"
+  ],
+  "author": {
+    "name": "Kenney",
+    "url": "https://kenney.nl/"
+  },
+  "source": {
+    "provider": "Kenney",
+    "sourceId": "addons/kenney_interface_sounds/confirmation_002.wav",
+    "pageUrl": "https://kenney.nl/assets/interface-sounds",
+    "downloadUrl": "https://raw.githubusercontent.com/Calinou/kenney-interface-sounds/4596a49eaf5a533948d49a47467f606bcdea70ff/addons/kenney_interface_sounds/confirmation_002.wav",
+    "mirrorUrl": "https://github.com/Calinou/kenney-interface-sounds/tree/4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "revision": "4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "originalSha256": "b23339f3fdcd9f54520ca73caa3a9ae93ecfb3675acdaf1468990feb5d55d5fa"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Confirmation 002\" by Kenney — https://kenney.nl/\nSource: https://kenney.nl/assets/interface-sounds\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "26cf4a844514504543d27e51de07a164948549de13dd76d6652d3b79b8af593b",
+    "sizeBytes": 49614,
+    "durationSeconds": 0.5616326530612245,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Confirmation-002--355db45d60.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "confirmation_002.wav",
+    "pack": "Interface Sounds",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "002",
+    "actions": [
+      "confirmation"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "interface feedback",
+        "text accent",
+        "notification"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "26cf4a844514504543d27e51de07a164948549de13dd76d6652d3b79b8af593b",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -13.3,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.9,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "rubberduck:75-cc0-breaking-falling-hit-sfx:bfh1_falling_07",
+  "kind": "sound-effect",
+  "title": "Falling 07",
+  "titleEs": "Caída de objeto",
+  "shortDescription": "Caída de objeto, variante 07.",
+  "description": "Falling 07. Impact, fall or break sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "impacts and destruction",
+    "falling"
+  ],
+  "categories": [
+    "Impacts and Destruction"
+  ],
+  "searchAliases": [
+    "caida",
+    "impact",
+    "foley",
+    "impacto",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "75-cc0-breaking-falling-hit-sfx/bfh1_falling_07.ogg",
+    "pageUrl": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/75-cc0-breaking-falling-hit-sfx/bfh1_falling_07.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "9f369662ba8d6877740f443f404ed6f3505923c6bf17b2381548c6914054b5bf"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Falling 07\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "e8052d331ab1cf71e9a6786ce66216b64a583eabaf3da522b84c94f47ca35bbe",
+    "sizeBytes": 213542,
+    "durationSeconds": 1.1117916666666667,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Falling-07--6c4accd4ae.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "bfh1_falling_07.ogg",
+    "pack": "75-cc0-breaking-falling-hit-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "07",
+    "actions": [
+      "falling"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "e8052d331ab1cf71e9a6786ce66216b64a583eabaf3da522b84c94f47ca35bbe",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -18.2,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -2.2,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

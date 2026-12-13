@@ -1,0 +1,91 @@
+{
+  "id": "rubberduck:100-cc0-sfx-2:sfx100v2_metal_04",
+  "kind": "sound-effect",
+  "title": "Metal 04",
+  "titleEs": "Sonido metálico",
+  "shortDescription": "Sonido metálico, variante 04.",
+  "description": "Metal 04. Metal object sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "metal"
+  ],
+  "categories": [
+    "Metal"
+  ],
+  "searchAliases": [
+    "metal",
+    "metálico",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-cc0-sfx-2/sfx100v2_metal_04.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx-2",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-cc0-sfx-2/sfx100v2_metal_04.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "33c7d65086795882b8ffaaa215be3b38695dcca5e2112e5d9e3fe6e67328dae7"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Metal 04\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-sfx-2\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "214cb56cb40ec5d1e3f5bcaea1d82ed27b2b3c0dd4f35bd5bb02c12aaf4828b7",
+    "sizeBytes": 73462,
+    "durationSeconds": 0.3822083333333333,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Metal-04--aaae74c9a4.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "sfx100v2_metal_04.ogg",
+    "pack": "100-cc0-sfx-2",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "metal",
+    "variant": "04",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "214cb56cb40ec5d1e3f5bcaea1d82ed27b2b3c0dd4f35bd5bb02c12aaf4828b7",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": null,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -1.5,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

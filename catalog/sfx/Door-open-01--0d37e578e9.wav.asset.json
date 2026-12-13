@@ -1,0 +1,99 @@
+{
+  "id": "rubberduck:100-CC0-wood-metal-SFX:door_open_01",
+  "kind": "sound-effect",
+  "title": "Door open 01",
+  "titleEs": "Apertura de puerta",
+  "shortDescription": "Apertura de puerta, variante 01.",
+  "description": "Door open 01. Door or lock sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "doors and locks",
+    "door",
+    "open"
+  ],
+  "categories": [
+    "Doors and Locks"
+  ],
+  "searchAliases": [
+    "puerta",
+    "abrir",
+    "apertura",
+    "door",
+    "lock",
+    "cerradura",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-CC0-wood-metal-SFX/door_open_01.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-CC0-wood-metal-SFX/door_open_01.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "58455b99af8f62b10559607435de0f72b9c798ebe085f49101df3c3d9ec043c7"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Door open 01\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-metal-and-wood-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "6fd817488cf3c73f13485afbecd34708651ca01592c816d7de139e068ad787af",
+    "sizeBytes": 83266,
+    "durationSeconds": 0.4332708333333333,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Door-open-01--0d37e578e9.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "door_open_01.ogg",
+    "pack": "100-CC0-wood-metal-SFX",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "01",
+    "actions": [
+      "open"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "6fd817488cf3c73f13485afbecd34708651ca01592c816d7de139e068ad787af",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -19.7,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.4,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

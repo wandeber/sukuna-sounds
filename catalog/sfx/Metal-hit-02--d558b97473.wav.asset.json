@@ -1,0 +1,96 @@
+{
+  "id": "rubberduck:100-CC0-wood-metal-SFX:metal_hit_02",
+  "kind": "sound-effect",
+  "title": "Metal hit 02",
+  "titleEs": "Golpe sobre metal",
+  "shortDescription": "Golpe sobre metal, variante 02.",
+  "description": "Metal hit 02. Metal object sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "metal",
+    "hit"
+  ],
+  "categories": [
+    "Metal"
+  ],
+  "searchAliases": [
+    "metal",
+    "golpe",
+    "impacto",
+    "metálico",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-CC0-wood-metal-SFX/metal_hit_02.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-CC0-wood-metal-SFX/metal_hit_02.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "9074c0828727bd00834cabcaaf5b8cbff2cfad7b45676b95d86c0919e444f8b1"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Metal hit 02\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-metal-and-wood-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "a4b543486aca59fae58657f2c1431be00e9c9e1706b625118836568cd68b629e",
+    "sizeBytes": 83550,
+    "durationSeconds": 0.43475,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Metal-hit-02--d558b97473.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "metal_hit_02.ogg",
+    "pack": "100-CC0-wood-metal-SFX",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "metal",
+    "variant": "02",
+    "actions": [
+      "hit"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "a4b543486aca59fae58657f2c1431be00e9c9e1706b625118836568cd68b629e",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -17.4,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": 0,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

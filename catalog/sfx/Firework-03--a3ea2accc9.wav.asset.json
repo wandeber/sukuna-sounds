@@ -1,0 +1,97 @@
+{
+  "id": "rubberduck:25-CC0-bang-sfx:fw_03",
+  "kind": "sound-effect",
+  "title": "Firework 03",
+  "titleEs": "Fuegos artificiales",
+  "shortDescription": "Fuegos artificiales, variante 03.",
+  "description": "Firework 03. Bang, explosion or firework sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "explosions and fireworks",
+    "firework"
+  ],
+  "categories": [
+    "Explosions and Fireworks"
+  ],
+  "searchAliases": [
+    "fuegos",
+    "artificiales",
+    "bang",
+    "explosion",
+    "explosión",
+    "estallido",
+    "pirotecnia",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "25-CC0-bang-sfx/fw_03.ogg",
+    "pageUrl": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/25-CC0-bang-sfx/fw_03.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "2f2c7e9d44d61a5ddcdf7982383229e9b3fa6e0d37651c07030ab7d21baca49c"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Firework 03\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/25-cc0-bang-firework-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "d7c786d1a78af4d5e0c70bdf6198b5153857f859c17c68b4c16f408c46e525eb",
+    "sizeBytes": 253798,
+    "durationSeconds": 1.3214583333333334,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Firework-03--a3ea2accc9.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "fw_03.ogg",
+    "pack": "25-CC0-bang-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "03",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "d7c786d1a78af4d5e0c70bdf6198b5153857f859c17c68b4c16f408c46e525eb",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -25.2,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.2,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

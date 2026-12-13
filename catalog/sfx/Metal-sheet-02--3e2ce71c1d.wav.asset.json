@@ -1,0 +1,93 @@
+{
+  "id": "rubberduck:100-CC0-wood-metal-SFX:metal_sheet_02",
+  "kind": "sound-effect",
+  "title": "Metal sheet 02",
+  "titleEs": "Chapa metálica",
+  "shortDescription": "Chapa metálica, variante 02.",
+  "description": "Metal sheet 02. Metal object sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "metal",
+    "sheet"
+  ],
+  "categories": [
+    "Metal"
+  ],
+  "searchAliases": [
+    "metal",
+    "chapa",
+    "metálico",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-CC0-wood-metal-SFX/metal_sheet_02.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-CC0-wood-metal-SFX/metal_sheet_02.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "152604697b4a7e36f7b0644bb4ffc9fbb96831c2387313e9e14c732068420606"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Metal sheet 02\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-metal-and-wood-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "ecaf109ab3cf5f2da70c9f94f4762dc92bf21de962f24dc80d5f2f6602fbdf9e",
+    "sizeBytes": 83030,
+    "durationSeconds": 0.43204166666666666,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Metal-sheet-02--3e2ce71c1d.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "metal_sheet_02.ogg",
+    "pack": "100-CC0-wood-metal-SFX",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "metal",
+    "variant": "02",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "ecaf109ab3cf5f2da70c9f94f4762dc92bf21de962f24dc80d5f2f6602fbdf9e",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -15.1,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": 0.1,
+    "truePeakAboveFullScale": true
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "rubberduck:50-cc0-sci-fi-sfx:retro_laser_01",
+  "kind": "sound-effect",
+  "title": "Retro laser 01",
+  "titleEs": "Efecto de láser retro",
+  "shortDescription": "Efecto de láser retro, variante 01.",
+  "description": "Retro laser 01. Science-fiction sound effect. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "sci-fi",
+    "retro",
+    "laser"
+  ],
+  "categories": [
+    "Sci-Fi"
+  ],
+  "searchAliases": [
+    "retro",
+    "videojuego",
+    "laser",
+    "sci-fi",
+    "science fiction",
+    "futuristic",
+    "ciencia ficción",
+    "futurista",
+    "gráfico",
+    "énfasis"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "50-cc0-sci-fi-sfx/retro_laser_01.ogg",
+    "pageUrl": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/50-cc0-sci-fi-sfx/retro_laser_01.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "c52da63f1049bfc101e6ad167787c36c9d8a2767c38ff4f0269a083bf6526b59"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Retro laser 01\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/50-cc0-sci-fi-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "6e8ed2a6241d933926f7e08b2298d5bfc2d2a355981fbb512c7b513f5aba009c",
+    "sizeBytes": 94026,
+    "durationSeconds": 0.5325850340136055,
+    "sampleRateHz": 44100,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Retro-laser-01--40f49cf722.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "retro_laser_01.ogg",
+    "pack": "50-cc0-sci-fi-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "01",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "science-fiction scene",
+        "graphic accent"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "6e8ed2a6241d933926f7e08b2298d5bfc2d2a355981fbb512c7b513f5aba009c",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -17.4,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": 0.1,
+    "truePeakAboveFullScale": true
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

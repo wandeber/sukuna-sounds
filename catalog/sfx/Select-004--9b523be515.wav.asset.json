@@ -1,0 +1,102 @@
+{
+  "id": "kenney:kenney_interface_sounds:select_004",
+  "kind": "sound-effect",
+  "title": "Select 004",
+  "titleEs": "Selección de interfaz",
+  "shortDescription": "Selección de interfaz, variante 004.",
+  "description": "Select 004. Interface feedback sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "interface",
+    "select"
+  ],
+  "categories": [
+    "Interface"
+  ],
+  "searchAliases": [
+    "seleccionar",
+    "seleccion",
+    "ui",
+    "button",
+    "notification",
+    "botón",
+    "notificación",
+    "interfaz",
+    "texto",
+    "énfasis",
+    "aviso"
+  ],
+  "author": {
+    "name": "Kenney",
+    "url": "https://kenney.nl/"
+  },
+  "source": {
+    "provider": "Kenney",
+    "sourceId": "addons/kenney_interface_sounds/select_004.wav",
+    "pageUrl": "https://kenney.nl/assets/interface-sounds",
+    "downloadUrl": "https://raw.githubusercontent.com/Calinou/kenney-interface-sounds/4596a49eaf5a533948d49a47467f606bcdea70ff/addons/kenney_interface_sounds/select_004.wav",
+    "mirrorUrl": "https://github.com/Calinou/kenney-interface-sounds/tree/4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "revision": "4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "originalSha256": "50278d1229cebe4bc3a76bbc9e1ef829683e190d4971e4406e38cedbf8a31087"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Select 004\" by Kenney — https://kenney.nl/\nSource: https://kenney.nl/assets/interface-sounds\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "41359486feb6d0e3380b63fbc6a4e334feb5bb6dab67075c09dec1da170e72c8",
+    "sizeBytes": 33998,
+    "durationSeconds": 0.38458049886621315,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Select-004--9b523be515.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "select_004.wav",
+    "pack": "Interface Sounds",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "004",
+    "actions": [
+      "select"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "interface feedback",
+        "text accent",
+        "notification"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "41359486feb6d0e3380b63fbc6a4e334feb5bb6dab67075c09dec1da170e72c8",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": null,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.7,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

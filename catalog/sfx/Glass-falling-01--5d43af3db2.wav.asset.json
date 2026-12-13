@@ -1,0 +1,96 @@
+{
+  "id": "rubberduck:75-cc0-breaking-falling-hit-sfx:bfh1_glass_falling_01",
+  "kind": "sound-effect",
+  "title": "Glass falling 01",
+  "titleEs": "Caída de un objeto de cristal",
+  "shortDescription": "Caída de un objeto de cristal, variante 01.",
+  "description": "Glass falling 01. Glass object sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "glass",
+    "falling"
+  ],
+  "categories": [
+    "Glass"
+  ],
+  "searchAliases": [
+    "cristal",
+    "vidrio",
+    "caida",
+    "glass",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "75-cc0-breaking-falling-hit-sfx/bfh1_glass_falling_01.ogg",
+    "pageUrl": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/75-cc0-breaking-falling-hit-sfx/bfh1_glass_falling_01.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "444d1d351eada5c0b8849420dd09fcd95024e28fc7423b3f41effd0df1729337"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Glass falling 01\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "6477002e9fb22111b79eaf9115841e62d730c89ed1310a547f5599b7a5dac301",
+    "sizeBytes": 82778,
+    "durationSeconds": 0.43072916666666666,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Glass-falling-01--5d43af3db2.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "bfh1_glass_falling_01.ogg",
+    "pack": "75-cc0-breaking-falling-hit-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "glass",
+    "variant": "01",
+    "actions": [
+      "falling"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "6477002e9fb22111b79eaf9115841e62d730c89ed1310a547f5599b7a5dac301",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -13.9,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -1.3,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

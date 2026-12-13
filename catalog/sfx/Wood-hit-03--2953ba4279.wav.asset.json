@@ -1,0 +1,97 @@
+{
+  "id": "rubberduck:75-cc0-breaking-falling-hit-sfx:bfh1_wood_hit_03",
+  "kind": "sound-effect",
+  "title": "Wood hit 03",
+  "titleEs": "Golpe sobre madera",
+  "shortDescription": "Golpe sobre madera, variante 03.",
+  "description": "Wood hit 03. Wooden object sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "wood",
+    "hit"
+  ],
+  "categories": [
+    "Wood"
+  ],
+  "searchAliases": [
+    "madera",
+    "golpe",
+    "impacto",
+    "wood",
+    "wooden",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "75-cc0-breaking-falling-hit-sfx/bfh1_wood_hit_03.ogg",
+    "pageUrl": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/75-cc0-breaking-falling-hit-sfx/bfh1_wood_hit_03.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "3b9f304e4de3a54624cfa9e2b2326cfe4c202d3e368dd899e7dacb0d0be78f57"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Wood hit 03\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "74f8d1237d7bf23e5cb4b955326733c7c65bd8d88f1eb17a09eee90e472c472c",
+    "sizeBytes": 77478,
+    "durationSeconds": 0.403125,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Wood-hit-03--2953ba4279.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "bfh1_wood_hit_03.ogg",
+    "pack": "75-cc0-breaking-falling-hit-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "wood",
+    "variant": "03",
+    "actions": [
+      "hit"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "74f8d1237d7bf23e5cb4b955326733c7c65bd8d88f1eb17a09eee90e472c472c",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -23.4,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -2.3,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

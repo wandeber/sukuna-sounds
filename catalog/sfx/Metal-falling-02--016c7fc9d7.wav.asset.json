@@ -1,0 +1,95 @@
+{
+  "id": "rubberduck:75-cc0-breaking-falling-hit-sfx:bfh1_metal_falling_02",
+  "kind": "sound-effect",
+  "title": "Metal falling 02",
+  "titleEs": "Caída de un objeto metálico",
+  "shortDescription": "Caída de un objeto metálico, variante 02.",
+  "description": "Metal falling 02. Metal object sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "metal",
+    "falling"
+  ],
+  "categories": [
+    "Metal"
+  ],
+  "searchAliases": [
+    "metal",
+    "caida",
+    "metálico",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "75-cc0-breaking-falling-hit-sfx/bfh1_metal_falling_02.ogg",
+    "pageUrl": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/75-cc0-breaking-falling-hit-sfx/bfh1_metal_falling_02.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "e40e73a05a9b1ae7d45e24aa898bf610b32334dae80a5c00abe3e2ce0f7d207a"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Metal falling 02\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "1a606f3f8995bc23822f0f8f22908ea0f8153e3fea2ce221d0f259a312d3e0f0",
+    "sizeBytes": 142258,
+    "durationSeconds": 0.7405208333333333,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Metal-falling-02--016c7fc9d7.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "bfh1_metal_falling_02.ogg",
+    "pack": "75-cc0-breaking-falling-hit-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "metal",
+    "variant": "02",
+    "actions": [
+      "falling"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "1a606f3f8995bc23822f0f8f22908ea0f8153e3fea2ce221d0f259a312d3e0f0",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -15.5,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -2.1,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

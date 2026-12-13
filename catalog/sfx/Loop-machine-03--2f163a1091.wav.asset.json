@@ -1,0 +1,101 @@
+{
+  "id": "rubberduck:100-cc0-sfx-2:sfx100v2_loop_machine_03",
+  "kind": "sound-effect",
+  "title": "Loop machine 03",
+  "titleEs": "Maquinaria en bucle",
+  "shortDescription": "Maquinaria en bucle, variante 03.",
+  "description": "Loop machine 03. Tool or machine sound. The publisher labels this as a loop; seamlessness has not been auditioned.",
+  "tags": [
+    "tools and machinery",
+    "loop",
+    "machine"
+  ],
+  "categories": [
+    "Tools and Machinery"
+  ],
+  "searchAliases": [
+    "bucle",
+    "ambiente",
+    "maquina",
+    "mecanismo",
+    "tool",
+    "machine",
+    "workshop",
+    "herramienta",
+    "máquina",
+    "taller",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-cc0-sfx-2/sfx100v2_loop_machine_03.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx-2",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-cc0-sfx-2/sfx100v2_loop_machine_03.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "0508e8b7c73e0492ff58abc2dcae303f5492c1e14b51dc62a74387db1ca13b73"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Loop machine 03\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-sfx-2\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "18e796976d178476b98d3af61238b3e8243abdc6886870856bc4b501ed279619",
+    "sizeBytes": 353098,
+    "durationSeconds": 1.8386458333333333,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Loop-machine-03--2f163a1091.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "sfx100v2_loop_machine_03.ogg",
+    "pack": "100-cc0-sfx-2",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "publisher-labelled",
+    "material": null,
+    "variant": "03",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "18e796976d178476b98d3af61238b3e8243abdc6886870856bc4b501ed279619",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -17.6,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -9.6,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

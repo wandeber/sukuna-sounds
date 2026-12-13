@@ -1,0 +1,98 @@
+{
+  "id": "rubberduck:100-cc0-sfx-2:sfx100v2_footstep_wet_02",
+  "kind": "sound-effect",
+  "title": "Footstep wet 02",
+  "titleEs": "Pisada sobre una superficie mojada",
+  "shortDescription": "Pisada sobre una superficie mojada, variante 02.",
+  "description": "Footstep wet 02. Footstep sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "footsteps",
+    "footstep",
+    "wet"
+  ],
+  "categories": [
+    "Footsteps"
+  ],
+  "searchAliases": [
+    "pasos",
+    "pisadas",
+    "mojado",
+    "footstep",
+    "pisada",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-cc0-sfx-2/sfx100v2_footstep_wet_02.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx-2",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-cc0-sfx-2/sfx100v2_footstep_wet_02.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "b2cfbdd75ee970dcb68cc157fec818eda2f5802989b0da684aa67817cb914b52"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Footstep wet 02\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-sfx-2\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "3dfc50365dc59ca89f5bc72bce05aa79afd1e117ad3203175ab325827bc28e08",
+    "sizeBytes": 77226,
+    "durationSeconds": 0.4018125,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Footstep-wet-02--24e7e02dff.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "sfx100v2_footstep_wet_02.ogg",
+    "pack": "100-cc0-sfx-2",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "02",
+    "actions": [
+      "footstep"
+    ]
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "3dfc50365dc59ca89f5bc72bce05aa79afd1e117ad3203175ab325827bc28e08",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -28.8,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -14,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "rubberduck:50-cc0-sci-fi-sfx:terminal_09",
+  "kind": "sound-effect",
+  "title": "Terminal 09",
+  "titleEs": "Terminal futurista",
+  "shortDescription": "Terminal futurista, variante 09.",
+  "description": "Terminal 09. Science-fiction sound effect. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "sci-fi",
+    "terminal"
+  ],
+  "categories": [
+    "Sci-Fi"
+  ],
+  "searchAliases": [
+    "terminal",
+    "ordenador",
+    "sci-fi",
+    "science fiction",
+    "futuristic",
+    "ciencia ficción",
+    "futurista",
+    "gráfico",
+    "énfasis"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "50-cc0-sci-fi-sfx/terminal_09.ogg",
+    "pageUrl": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/50-cc0-sci-fi-sfx/terminal_09.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "b5080d8ce8399d83391a9129e4e593e38abcdd7522008f776c4a94bd39006270"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Terminal 09\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/50-cc0-sci-fi-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "f1afd229c662868d2db8c351528f28cb4939c24ff7a483e9868e958b2f00cf60",
+    "sizeBytes": 51166,
+    "durationSeconds": 0.2896145124716553,
+    "sampleRateHz": 44100,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Terminal-09--50a56614ab.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "terminal_09.ogg",
+    "pack": "50-cc0-sci-fi-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "09",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "science-fiction scene",
+        "graphic accent"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "f1afd229c662868d2db8c351528f28cb4939c24ff7a483e9868e958b2f00cf60",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": null,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.6,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

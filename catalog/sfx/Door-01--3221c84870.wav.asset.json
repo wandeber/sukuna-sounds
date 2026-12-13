@@ -1,0 +1,94 @@
+{
+  "id": "rubberduck:100-CC0-SFX:door_01",
+  "kind": "sound-effect",
+  "title": "Door 01",
+  "titleEs": "Sonido de puerta",
+  "shortDescription": "Sonido de puerta, variante 01.",
+  "description": "Door 01. Door or lock sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "doors and locks",
+    "door"
+  ],
+  "categories": [
+    "Doors and Locks"
+  ],
+  "searchAliases": [
+    "puerta",
+    "door",
+    "lock",
+    "cerradura",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-CC0-SFX/door_01.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-CC0-SFX/door_01.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "a1a7fd61ccd03dd58151f5429d6447ad80c2f31c3e357c4756609a0c6c945391"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Door 01\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "eb202a4d6b2210396d9168c4dc1628b711da4c488b76de2af1866ddf60a57a7f",
+    "sizeBytes": 533926,
+    "durationSeconds": 2.7804583333333333,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Door-01--3221c84870.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "door_01.ogg",
+    "pack": "100-CC0-SFX",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "01",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "eb202a4d6b2210396d9168c4dc1628b711da4c488b76de2af1866ddf60a57a7f",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -22.9,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -10.8,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

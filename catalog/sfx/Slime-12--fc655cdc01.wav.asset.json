@@ -1,0 +1,97 @@
+{
+  "id": "rubberduck:40-cc0-water-splash-slime-sfx:slime_12",
+  "kind": "sound-effect",
+  "title": "Slime 12",
+  "titleEs": "Efecto viscoso",
+  "shortDescription": "Efecto viscoso, variante 12.",
+  "description": "Slime 12. Water or liquid sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "water and liquids",
+    "slime"
+  ],
+  "categories": [
+    "Water and Liquids"
+  ],
+  "searchAliases": [
+    "viscoso",
+    "baba",
+    "wet",
+    "liquid",
+    "agua",
+    "líquido",
+    "mojado",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "40-cc0-water-splash-slime-sfx/slime_12.ogg",
+    "pageUrl": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/40-cc0-water-splash-slime-sfx/slime_12.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "de5437b5ad2af49f6914679011bb212934986c1e13e9a4c9cf45537490f66f6e"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Slime 12\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/40-cc0-water-splash-slime-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "cd2d4aa8b8ab223162b2744758194176e9ccfa927b5e5698ab8ed63098717d2f",
+    "sizeBytes": 44202,
+    "durationSeconds": 0.2298125,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Slime-12--fc655cdc01.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "slime_12.ogg",
+    "pack": "40-cc0-water-splash-slime-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "12",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "cd2d4aa8b8ab223162b2744758194176e9ccfa927b5e5698ab8ed63098717d2f",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": null,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -2.5,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

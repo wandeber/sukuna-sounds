@@ -1,0 +1,97 @@
+{
+  "id": "rubberduck:100-CC0-SFX:tools_02",
+  "kind": "sound-effect",
+  "title": "Tools 02",
+  "titleEs": "Herramienta",
+  "shortDescription": "Herramienta, variante 02.",
+  "description": "Tools 02. Tool or machine sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "tools and machinery",
+    "tools"
+  ],
+  "categories": [
+    "Tools and Machinery"
+  ],
+  "searchAliases": [
+    "herramientas",
+    "tool",
+    "machine",
+    "workshop",
+    "herramienta",
+    "máquina",
+    "taller",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-CC0-SFX/tools_02.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-CC0-SFX/tools_02.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "b8439c5881ea9a6d4f2d373a75d9e95b40b0b8c158a98f6c0fe69f5f3d0932c4"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Tools 02\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "dcf54172d6b85a53b3aa2b9e0eefa84aaefbef59d89d63949de470ab9977605d",
+    "sizeBytes": 106598,
+    "durationSeconds": 0.5547916666666667,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Tools-02--98e8cc77a4.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "tools_02.ogg",
+    "pack": "100-CC0-SFX",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "02",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "dcf54172d6b85a53b3aa2b9e0eefa84aaefbef59d89d63949de470ab9977605d",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -18.9,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -0.2,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

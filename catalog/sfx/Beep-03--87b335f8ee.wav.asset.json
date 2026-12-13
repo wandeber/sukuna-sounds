@@ -1,0 +1,96 @@
+{
+  "id": "rubberduck:50-cc0-sci-fi-sfx:beep_03",
+  "kind": "sound-effect",
+  "title": "Beep 03",
+  "titleEs": "Pitido electrónico",
+  "shortDescription": "Pitido electrónico, variante 03.",
+  "description": "Beep 03. Science-fiction sound effect. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "sci-fi",
+    "beep"
+  ],
+  "categories": [
+    "Sci-Fi"
+  ],
+  "searchAliases": [
+    "pitido",
+    "sci-fi",
+    "science fiction",
+    "futuristic",
+    "ciencia ficción",
+    "futurista",
+    "gráfico",
+    "énfasis"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "50-cc0-sci-fi-sfx/beep_03.ogg",
+    "pageUrl": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/50-cc0-sci-fi-sfx/beep_03.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "61f8eca45a0ea759a89798e8551b31cf33f101e84907095748ab42501295e94b"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Beep 03\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/50-cc0-sci-fi-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "4e8596146409e59f25dea56f0f5f041ddbd8f2a5a51aeca4f4bf0260a2567c41",
+    "sizeBytes": 41566,
+    "durationSeconds": 0.23519274376417235,
+    "sampleRateHz": 44100,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Beep-03--87b335f8ee.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "beep_03.ogg",
+    "pack": "50-cc0-sci-fi-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": null,
+    "variant": "03",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "science-fiction scene",
+        "graphic accent"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "4e8596146409e59f25dea56f0f5f041ddbd8f2a5a51aeca4f4bf0260a2567c41",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": null,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -2.9,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

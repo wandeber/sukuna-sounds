@@ -1,0 +1,99 @@
+{
+  "id": "rubberduck:40-cc0-water-splash-slime-sfx:loop_bubbles_02",
+  "kind": "sound-effect",
+  "title": "Loop bubbles 02",
+  "titleEs": "Burbujas en bucle",
+  "shortDescription": "Burbujas en bucle, variante 02.",
+  "description": "Loop bubbles 02. Water or liquid sound. The publisher labels this as a loop; seamlessness has not been auditioned.",
+  "tags": [
+    "water and liquids",
+    "loop",
+    "bubbles"
+  ],
+  "categories": [
+    "Water and Liquids"
+  ],
+  "searchAliases": [
+    "bucle",
+    "ambiente",
+    "burbujas",
+    "wet",
+    "liquid",
+    "agua",
+    "líquido",
+    "mojado",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "40-cc0-water-splash-slime-sfx/loop_bubbles_02.ogg",
+    "pageUrl": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/40-cc0-water-splash-slime-sfx/loop_bubbles_02.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "e1b572a7a0ed264313b1ed3e66c3ee9839bcc04fd0bea913ff68158208623166"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Loop bubbles 02\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/40-cc0-water-splash-slime-sfx\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "78138e820e8c177ab2ac5493f34f8b7f558c796b74bed86d9ea7b7e490981f39",
+    "sizeBytes": 1408114,
+    "durationSeconds": 7.333520833333333,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Loop-bubbles-02--c8c67f064c.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "loop_bubbles_02.ogg",
+    "pack": "40-cc0-water-splash-slime-sfx",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "publisher-labelled",
+    "material": null,
+    "variant": "02",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "78138e820e8c177ab2ac5493f34f8b7f558c796b74bed86d9ea7b7e490981f39",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -27.8,
+    "loudnessRangeLu": 2.3,
+    "truePeakDbtp": -7.5,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

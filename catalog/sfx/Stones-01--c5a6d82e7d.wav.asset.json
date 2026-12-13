@@ -1,0 +1,95 @@
+{
+  "id": "rubberduck:100-cc0-sfx-2:sfx100v2_stones_01",
+  "kind": "sound-effect",
+  "title": "Stones 01",
+  "titleEs": "Piedras",
+  "shortDescription": "Piedras, variante 01.",
+  "description": "Stones 01. Stone or rock sound. Categorized from the source filename; no additional acoustic qualities inferred.",
+  "tags": [
+    "stone",
+    "stones"
+  ],
+  "categories": [
+    "Stone"
+  ],
+  "searchAliases": [
+    "piedras",
+    "stone",
+    "rock",
+    "piedra",
+    "roca",
+    "detalle",
+    "escena"
+  ],
+  "author": {
+    "name": "rubberduck",
+    "url": "https://opengameart.org/users/rubberduck"
+  },
+  "source": {
+    "provider": "OpenGameArt",
+    "sourceId": "100-cc0-sfx-2/sfx100v2_stones_01.ogg",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx-2",
+    "downloadUrl": "https://raw.githubusercontent.com/lavenderdotpet/CC0-Public-Domain-Sounds/f2b6264f9ab89fabc266914c3654685d68c5a39b/100-cc0-sfx-2/sfx100v2_stones_01.ogg",
+    "mirrorUrl": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds/tree/f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "originalSha256": "20d293a892e1fa6330da2569065aa260a822198bddce2b183f8c11642e7deb4d"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "requiresAttribution": false,
+    "creditText": "\"Stones 01\" by rubberduck — https://opengameart.org/users/rubberduck\nSource: https://opengameart.org/content/100-cc0-sfx-2\nLicense: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/\nConverted to PCM WAV for native playback."
+  },
+  "file": {
+    "sha256": "6ce12ce5900d1e2deb70a647f25a6c672c29203a929afc206e5fd1f203f2d084",
+    "sizeBytes": 93974,
+    "durationSeconds": 0.48904166666666665,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "codec": "lpcm",
+    "path": "Starter Sound Effects/Stones-01--c5a6d82e7d.wav"
+  },
+  "review": {
+    "metadataBasis": "publisher pack descriptions and descriptive filenames; no inferred acoustic details",
+    "audioAuditioned": false,
+    "technicalValidation": "AVFoundation probe; complete FFmpeg decode; SHA-256 verification; EBU R128 loudness and true-peak measurement"
+  },
+  "publisherMetadata": {
+    "originalFilename": "sfx100v2_stones_01.ogg",
+    "pack": "100-cc0-sfx-2",
+    "collection": {}
+  },
+  "music": {},
+  "soundEffect": {
+    "loop": "not-labelled",
+    "material": "stones",
+    "variant": "01",
+    "actions": []
+  },
+  "editorial": {
+    "suggestedUses": {
+      "basis": "category-based suggestion, not an audition",
+      "values": [
+        "foley",
+        "scene detail"
+      ]
+    },
+    "audioAuditioned": false
+  },
+  "signalAnalysis": {
+    "version": 1,
+    "sourceSha256": "6ce12ce5900d1e2deb70a647f25a6c672c29203a929afc206e5fd1f203f2d084",
+    "method": "EBU R128 via FFmpeg; true-peak oversampling; complete decode without modifying the asset",
+    "integratedLufs": -24.2,
+    "loudnessRangeLu": null,
+    "truePeakDbtp": -1.2,
+    "truePeakAboveFullScale": false
+  },
+  "processing": {
+    "operation": "decoded-to-pcm-wav",
+    "codec": "pcm_s16le",
+    "normalized": false,
+    "sampleRate": "preserved",
+    "channels": "preserved"
+  }
+}

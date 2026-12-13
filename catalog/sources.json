@@ -1,0 +1,90 @@
+[
+  {
+    "folder": "100-CC0-SFX",
+    "author": "rubberduck",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx",
+    "publishedCount": 100,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "mirror": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "authorUrl": "https://opengameart.org/users/rubberduck"
+  },
+  {
+    "folder": "100-CC0-wood-metal-SFX",
+    "author": "rubberduck",
+    "pageUrl": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "publishedCount": 100,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "mirror": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "authorUrl": "https://opengameart.org/users/rubberduck"
+  },
+  {
+    "folder": "100-cc0-sfx-2",
+    "author": "rubberduck",
+    "pageUrl": "https://opengameart.org/content/100-cc0-sfx-2",
+    "publishedCount": 100,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "mirror": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "authorUrl": "https://opengameart.org/users/rubberduck"
+  },
+  {
+    "folder": "40-cc0-water-splash-slime-sfx",
+    "author": "rubberduck",
+    "pageUrl": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "publishedCount": 40,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "mirror": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "authorUrl": "https://opengameart.org/users/rubberduck"
+  },
+  {
+    "folder": "75-cc0-breaking-falling-hit-sfx",
+    "author": "rubberduck",
+    "pageUrl": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+    "publishedCount": 75,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "mirror": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "authorUrl": "https://opengameart.org/users/rubberduck"
+  },
+  {
+    "folder": "25-CC0-bang-sfx",
+    "author": "rubberduck",
+    "pageUrl": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "publishedCount": 25,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "mirror": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "authorUrl": "https://opengameart.org/users/rubberduck"
+  },
+  {
+    "folder": "50-cc0-sci-fi-sfx",
+    "author": "rubberduck",
+    "pageUrl": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+    "publishedCount": 50,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "mirror": "https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds",
+    "revision": "f2b6264f9ab89fabc266914c3654685d68c5a39b",
+    "authorUrl": "https://opengameart.org/users/rubberduck"
+  },
+  {
+    "folder": "addons/kenney_interface_sounds",
+    "author": "Kenney",
+    "pageUrl": "https://kenney.nl/assets/interface-sounds",
+    "publishedCount": 100,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "mirror": "https://github.com/Calinou/kenney-interface-sounds",
+    "revision": "4596a49eaf5a533948d49a47467f606bcdea70ff",
+    "authorUrl": "https://kenney.nl/"
+  }
+]
