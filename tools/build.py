@@ -35,7 +35,7 @@ def read(path):
     return path.read_bytes()
 
 
-def validate(asset, name, data, sources):
+def validate(asset, name, data, audio_sha256, sources):
     source, author, license = asset["source"], asset["author"], asset["license"]
     folder, original = source["sourceId"].rsplit("/", 1)
     item = sources[folder]
@@ -57,7 +57,7 @@ def validate(asset, name, data, sources):
     media = asset["file"]
     require(media["path"] == f"{TITLE}/{name}" and media["sizeBytes"] == len(data)
             and data.startswith(b"RIFF") and data[8:12] == b"WAVE"
-            and sha(data) == media["sha256"] == asset["signalAnalysis"]["sourceSha256"],
+            and audio_sha256 == media["sha256"] == asset["signalAnalysis"]["sourceSha256"],
             f"Audio does not match the reviewed file for {name}")
 
 
@@ -67,23 +67,35 @@ def build(version, out):
     sources = {s["folder"]: s for s in json.loads(read(src / "sources.json"))}
     directory = src / "sfx"
     names = sorted(directory.glob("*.wav"))
-    expected = {p.name + suffix for p in names for suffix in ("", ".asset.json")}
+    metadata_directory = directory / ".sukuna" / "metadata"
+    expected = {p.name for p in names} | {metadata_directory.parent.name}
     require(0 < len(names) <= 1000 and {p.name for p in directory.iterdir()} == expected,
-            "Expected one metadata file next to every WAV and no extra files")
+            "Expected WAVs and a .sukuna metadata directory with no extra files")
+    require(metadata_directory.is_dir()
+            and {p.name for p in metadata_directory.parent.iterdir()} == {metadata_directory.name},
+            "Expected only .sukuna/metadata inside .sukuna")
+    metadata_digests = set()
     seen, entries, credits = set(), [], [TITLE]
     for path in names:
         name = path.name
         require(re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]{1,145}\.wav", name), f"Invalid name {name}")
         audio = read(path)
-        metadata = read(path.with_name(name + ".asset.json"))
+        audio_sha256 = sha(audio)
+        metadata_path = metadata_directory / audio_sha256 / "asset.json"
+        metadata = read(metadata_path)
+        require({p.name for p in metadata_path.parent.iterdir()} == {metadata_path.name},
+                f"Unexpected files alongside metadata for {name}")
+        metadata_digests.add(audio_sha256)
         asset = json.loads(metadata)
-        validate(asset, name, audio, sources)
+        validate(asset, name, audio, audio_sha256, sources)
         for key in (name.casefold(), asset["file"]["sha256"], asset["id"]):
             require(key not in seen, f"Duplicate identity or recording for {name}")
             seen.add(key)
         credits.append(name + "\n" + asset["license"]["creditText"])
         entries.append((asset["file"]["path"], audio))
-        entries.append((asset["file"]["path"] + ".asset.json", metadata))
+        entries.append((f"{TITLE}/{metadata_path.relative_to(directory).as_posix()}", metadata))
+    require({p.name for p in metadata_directory.iterdir()} == metadata_digests,
+            "Unexpected files or digests in .sukuna/metadata")
 
     report = ("\n\n".join(credits) + "\n").encode()
     require(len(report) <= 256 * 1024, "Credit file exceeds the pack limit")
@@ -110,7 +122,7 @@ def build(version, out):
     part = dict(name=pack.name, sizeBytes=pack.stat().st_size, sha256=digest.hexdigest())
     require(part["sizeBytes"] <= 1_900_000_000, "Pack exceeds the single part limit")
     summary = dict(id="sfx", version=version, title=TITLE, assetCount=len(names), totalBytes=part["sizeBytes"])
-    manifest = encode(dict(schema="sukuna.sound-pack", schemaVersion=1, **summary,
+    manifest = encode(dict(schema="sukuna.sound-pack", schemaVersion=2, **summary,
                            parts=[dict(**part, files=files)]))
     (out / "sfx.sound-pack.json").write_bytes(manifest)
     (out / "sfx-ATTRIBUTIONS.txt").write_bytes(report)
